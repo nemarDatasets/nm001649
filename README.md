@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001649-blue)](https://doi.org/10.82901/nemar.nm001649)
+
 # Open data: Visual load effects on the auditory steady-state responses to 20-, 40-, and 80-Hz amplitude-modulated tones
 
 Raw EEG from all 33 participants in the registered visual-load/ASSR dataset: 35 continuous BDF recordings, including eight pilot participants and 25 participants in the preregistered sample. The source processing scripts distinguish the raw BDF recordings from the separately deposited preprocessed FIF files.
