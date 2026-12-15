@@ -1,0 +1,25 @@
+{
+  "Name": "Open data: Visual load effects on the auditory steady-state responses to 20-, 40-, and 80-Hz amplitude-modulated tones",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Stefan Wiens",
+    "Malina Szychowska"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.17045/sthlmuni.12582002.v1",
+      "URL": "https://su.figshare.com/articles/dataset/Open_data_Visual_load_effects_on_the_auditory_steady-state_responses_to_20-_40-_and_80-Hz_amplitude-modulated_tones/12582002/1",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.17045/sthlmuni.12582002.v1",
+    "https://doi.org/10.1016/j.physbeh.2020.113240"
+  ],
+  "EthicsApprovals": [
+    "Ethical review and approval were not required for this study in accordance with local legal and institutional requirements."
+  ],
+  "Version": "1.0.0"
+}

@@ -1,0 +1,33 @@
+{
+  "onset": {
+    "Description": "Status transition onset from the BDF Status channel",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Instantaneous status transition",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Upstream preprocess_ASSR2.py TTL decoding; other transitions retain raw values without inferred meaning",
+    "Levels": {
+      "NoLoad": "NoLoad",
+      "LowNonTarget": "LowNonTarget",
+      "LowTarget": "LowTarget",
+      "HiNonTarget": "HiNonTarget",
+      "HiTarget": "HiTarget",
+      "BlockOnset_20": "BlockOnset_20",
+      "BlockOnset_40": "BlockOnset_40",
+      "BlockOnset_80": "BlockOnset_80",
+      "statuschange": "Status transition without an upstream visual-condition mapping"
+    }
+  },
+  "value": {
+    "Description": "Original numeric Status event code returned by MNE find_events (minimum duration 0.001 s)"
+  },
+  "sample": {
+    "Description": "Zero-based sample index in this run"
+  },
+  "ttl_code": {
+    "Description": "TTL bits decoded exactly as in upstream preprocess_ASSR2.py: reverse the binary status string, pad to 16 bits, then interpret positions 10 onward as decimal digits"
+  }
+}

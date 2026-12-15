@@ -1,0 +1,10 @@
+name	type	units	description	sampling_frequency	low_cutoff	high_cutoff	status	status_description
+Nz	EEG	µV	Nose electrode retained as acquired	2048.0	n/a	n/a	good	n/a
+Fpz	EEG	µV	Scalp electrode	2048.0	n/a	n/a	good	n/a
+Fz	EEG	µV	Scalp electrode	2048.0	n/a	n/a	good	n/a
+FCz	EEG	µV	Scalp electrode	2048.0	n/a	n/a	good	n/a
+Cz	EEG	µV	Scalp electrode	2048.0	n/a	n/a	good	n/a
+CPz	EEG	µV	Scalp electrode	2048.0	n/a	n/a	good	n/a
+Pz	EEG	µV	Scalp electrode	2048.0	n/a	n/a	good	n/a
+Cheek	MISC	µV	Cheek electrode; no bipolar EOG derivation applied	2048.0	n/a	n/a	good	n/a
+Status	TRIG	n/a	BioSemi status and stimulus trigger channel	2048.0	n/a	n/a	good	n/a

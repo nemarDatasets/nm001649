@@ -1,0 +1,3 @@
+1.0.0  2026-12-15
+  - Initial BIDS conversion of source 10.17045/sthlmuni.12582002.v1, version 1.
+  - Preserve all 35 raw BDF recordings for 33 participants and Status events; anonymize headers.

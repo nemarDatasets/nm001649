@@ -1,0 +1,5 @@
+{
+  "participant_id": {
+    "Description": "Source participant code with fp prefix; no demographic or identity linkage fields are included"
+  }
+}

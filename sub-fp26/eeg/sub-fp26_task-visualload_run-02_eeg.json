@@ -1,0 +1,25 @@
+{
+  "TaskName": "visualload",
+  "TaskDescription": "Visual letter task with no, low and high load during amplitude-modulated auditory tones; task label follows the registered visual-load protocol.",
+  "SamplingFrequency": 2048.0,
+  "PowerLineFrequency": 50,
+  "SoftwareFilters": "n/a",
+  "HardwareFilters": {
+    "BioSemi anti-aliasing low-pass": {
+      "CutoffFrequency": 417
+    }
+  },
+  "EEGReference": "BioSemi CMS/DRL acquisition reference; no offline re-reference applied",
+  "EEGGround": "BioSemi DRL",
+  "EEGPlacementScheme": "10-20",
+  "Manufacturer": "BioSemi",
+  "ManufacturersModelName": "ActiveTwo",
+  "RecordingType": "continuous",
+  "RecordingDuration": 1955.0,
+  "EEGChannelCount": 7,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 1,
+  "TriggerChannelCount": 1
+}
