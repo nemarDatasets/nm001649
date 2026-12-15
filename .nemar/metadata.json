@@ -1,0 +1,74 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Stefan Wiens": {
+      "orcid": "0000-0003-4531-4313"
+    },
+    "Malina Szychowska": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.17045/sthlmuni.12582002.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.physbeh.2020.113240",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001649",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001649",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Open data: Visual load effects on the auditory steady-state responses to 20-, 40-, and 80-Hz amplitude-modulated tones",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "5.27 GB (36 files)"
+  ],
+  "formats": [
+    ".bdf",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Raw EEG recordings from 33 participants in a registered study of how visual load affects auditory steady-state responses (ASSRs) to amplitude-modulated tones at 20, 40, and 80 Hz. The dataset has 35 continuous recordings, including eight pilot participants and 25 participants in the preregistered sample. Participants performed a visual letter task at no, low, and high load while the tones played. Recordings were made with six scalp electrodes plus nose and cheek channels and are provided in BIDS format with event annotations derived from the trigger channel.",
+  "methods_description": "EEG was recorded at 2048 Hz with nine channels: six scalp electrodes (Fpz, Fz, FCz, Cz, CPz, Pz), a nose electrode, a cheek MISC channel, and a status trigger channel. Participants did a visual letter task at no, low, and high load while amplitude-modulated auditory tones were presented. Trigger transitions were mapped to events following the original preprocessing script. Signals were converted from the raw BDF files without filtering, resampling, or re-referencing.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "auditory steady-state response"
+    },
+    {
+      "term": "visual load"
+    },
+    {
+      "term": "selective attention"
+    },
+    {
+      "term": "amplitude-modulated tones"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
+  "source_hash": "d0528265fc074ebccabefa171e3850be9b33078efbc88bed6e0b51f1d8bd8ce9"
+}
