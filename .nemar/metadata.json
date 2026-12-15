@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Open data: Visual load effects on the auditory steady-state responses to 20-, 40-, and 80-Hz amplitude-modulated tones",
-  "description": "Raw continuous EEG recorded from 33 participants performing a visual letter task at no, low and high load while hearing 20-, 40-, and 80-Hz amplitude-modulated tones, to examine visual load effects on the auditory steady-state response. The release holds 35 BDF recordings, including eight pilot participants and 25 participants in the preregistered sample. Data are in BIDS format with trigger-derived events.",
-  "methods_description": "Nine-channel EEG sampled at 2048 Hz: six scalp electrodes (Fpz, Fz, FCz, Cz, CPz, Pz), a nose electrode, a cheek MISC channel and a Status trigger channel. Participants did a visual letter task at no, low and high load during amplitude-modulated auditory stimulation. Signals and triggers were converted from BDF without filtering, resampling, epoching or re-referencing. Status-channel transitions were mapped to events following the upstream preprocessing script.",
+  "description": "Raw continuous EEG recordings from 33 participants performing a visual letter task at no, low, and high load while listening to amplitude-modulated tones at 20, 40, and 80 Hz. The dataset supports study of how visual load affects auditory steady-state responses. It includes 35 BDF recordings, eight from pilot participants and 25 from the preregistered sample, converted to BIDS without filtering or re-referencing.",
+  "methods_description": "EEG was recorded at 2048 Hz from six scalp electrodes (Fpz, Fz, FCz, Cz, CPz, Pz), a nose electrode, and a cheek electrode, plus a status trigger channel. Participants performed a visual letter task at no, low, and high load while amplitude-modulated auditory tones were presented. Trigger transitions are retained in events.tsv. Signals were not filtered, resampled, epoched, or re-referenced.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -69,7 +69,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "f42dc5e01f4fec12e207a5a07e6eaab54e2afbf232b0592bd13657a243de487b"
+  "source_hash": "46cfe67fd5c28ba4b60b15f780fe7d8284474bf3a6c0bc3e901a11ce688a01c8"
 }
