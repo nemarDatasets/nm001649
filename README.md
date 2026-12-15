@@ -13,3 +13,5 @@ BDF signals and trigger samples were copied without filtering, resampling, epoch
 Scope exclusions: the data_log.zip behavioral log files within ASSR2_rawdata.zip were omitted. ASSR2_README_figshare.txt, ASSR2.html, ASSR2_subset.html, ASSR2_experiment_scripts.zip, ASSR2_EEG_scripts.zip, ASSR2_EEG_preprocessed_data.zip, ASSR2_R_scripts.zip and ASSR2_results.zip are not release files. These are upstream documentation, analysis outputs, code, or alternative processed copies; consult the pinned source for them. All source EEG recordings in the selected raw archive were included. No archives, speech audio, images, documents, executable source code or demographic tables are distributed here.
 
 Ethics: the associated paper states verbatim: “Ethical review and approval were not required for this study in accordance with local legal and institutional requirements.” This is an explicit exemption statement, not a claim of board approval.
+
+Quality-control output is under derivatives/neuralreport/: a light metadata and recording-timeline report (35 recordings, 33 participants), not full signal-artifact analysis.
